@@ -9,18 +9,18 @@
     "start": "ng serve --host 0.0.0.0"
   },
   "dependencies": {
-    "@angular/common": "22.2.5",
-    "@angular/compiler": "22.2.5",
-    "@angular/core": "22.2.5",
-    "@angular/platform-browser": "22.2.5",
+    "@angular/common": "22.3.0",
+    "@angular/compiler": "22.3.0",
+    "@angular/core": "22.3.0",
+    "@angular/platform-browser": "22.3.0",
     "medium-zoom": "1.1.2",
     "rxjs": "7.8.2",
     "tslib": "2.9.1"
   },
   "devDependencies": {
-    "@angular/build": "22.2.6",
-    "@angular/cli": "22.2.6",
-    "@angular/compiler-cli": "22.2.5",
+    "@angular/build": "22.3.0",
+    "@angular/cli": "22.3.0",
+    "@angular/compiler-cli": "22.3.0",
     "typescript": "6.0.3"
   },
   "installConfig": {
