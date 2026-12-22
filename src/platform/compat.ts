@@ -40,6 +40,11 @@ export const isEscape = (event: KeyboardEvent): boolean => {
   return key === 'Escape' || key === 'Esc' || key === 27
 }
 
+export const isTab = (event: KeyboardEvent): boolean => {
+  const key = event.key || event.keyCode
+  return key === 'Tab' || key === 9
+}
+
 // Listeners receive the query, or its change event in newer browsers: both carry `matches`.
 export const listenForMotionChange = (
   listener: (change: { matches: boolean }) => void

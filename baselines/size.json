@@ -1,15 +1,15 @@
 {
   "consumers": {
     "medium-zoom": {
-      "js": 3374,
+      "js": 3396,
       "css": 0
     },
     "medium-zoom/dist/pure": {
-      "js": 3169,
+      "js": 3192,
       "css": 253
     },
     "medium-zoom/modern": {
-      "js": 3171,
+      "js": 3193,
       "css": 0
     },
     "core": {
@@ -73,31 +73,31 @@
     "dist/gallery/index.cjs": 5559,
     "dist/gallery/style.css": 953,
     "dist/gallery.css": 1135,
-    "dist/compat/index.mjs": 3382,
-    "dist/compat/index.cjs": 3375,
-    "dist/compat/pure/index.mjs": 3171,
-    "dist/compat/pure/index.cjs": 3174,
-    "dist/modern/index.mjs": 3198,
-    "dist/modern/index.cjs": 3188,
-    "dist/pure/index.mjs": 3171,
-    "dist/pure/index.cjs": 3174,
+    "dist/compat/index.mjs": 3406,
+    "dist/compat/index.cjs": 3402,
+    "dist/compat/pure/index.mjs": 3196,
+    "dist/compat/pure/index.cjs": 3199,
+    "dist/modern/index.mjs": 3219,
+    "dist/modern/index.cjs": 3208,
+    "dist/pure/index.mjs": 3196,
+    "dist/pure/index.cjs": 3199,
     "dist/modern/style.css": 233,
     "dist/style.css": 253,
-    "dist/medium-zoom.esm.js": 3382,
-    "dist/medium-zoom.min.js": 3468,
-    "dist/pure/index.js": 3171,
-    "dist/pure/medium-zoom.min.umd.js": 3259
+    "dist/medium-zoom.esm.js": 3406,
+    "dist/medium-zoom.min.js": 3490,
+    "dist/pure/index.js": 3196,
+    "dist/pure/medium-zoom.min.umd.js": 3284
   },
   "packages": {
     "release": {
       "files": 13,
-      "tarball": 24558,
-      "unpacked": 109815
+      "tarball": 24701,
+      "unpacked": 110663
     },
     "candidate": {
       "files": 65,
-      "tarball": 82117,
-      "unpacked": 357342
+      "tarball": 82386,
+      "unpacked": 358900
     }
   }
 }

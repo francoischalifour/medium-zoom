@@ -1,11 +1,11 @@
 {
-  "dist/medium-zoom.js": "sha256-Yp3/PBPfn9TkIv8hj3st2ByhTNpLIKXdMGE9ziC7CJY=",
-  "dist/medium-zoom.min.js": "sha256-UxMu0/vYphs9dRTndBisR3vwwRTkwCxFYhYan3pS1Os=",
-  "dist/medium-zoom.esm.js": "sha256-/5E11kdDBAgB/mOh01/LLfSC2ZO1C73RQdqdJc7CjxA=",
-  "dist/medium-zoom.d.ts": "sha256-nwSOgxd0hxtHu0oaP/kNd4pAQj6Ggaw+R4cn+YlXah4=",
-  "dist/pure/index.js": "sha256-IBnhpkZOoadqyAD+nHl9KJE/+RdPiSCWiNxDdWSOgWY=",
-  "dist/pure/index.d.ts": "sha256-nwSOgxd0hxtHu0oaP/kNd4pAQj6Ggaw+R4cn+YlXah4=",
-  "dist/pure/medium-zoom.umd.js": "sha256-BpVjbgksgBufJSNTrYsHctXn3nXLoTEYXt/0s/T7quc=",
-  "dist/pure/medium-zoom.min.umd.js": "sha256-VMjjEOhZxquJFPWqVVMZ/rEX8+7PmFrNaSnHh0gTRQ4=",
+  "dist/medium-zoom.js": "sha256-rDuSnBBC1lvRB7GKEd7TDfgQNgsdKPR/rbFYSAUqAks=",
+  "dist/medium-zoom.min.js": "sha256-0YvrU4MlsLkNAnS05LBGO0bo44sBSdcpglI3g3YHNmI=",
+  "dist/medium-zoom.esm.js": "sha256-uYgkNOGBxxq8Iiq/hF5oydXeujIxm851ohZVbz3UAQE=",
+  "dist/medium-zoom.d.ts": "sha256-YbbaMegAQiYHREyyx2CukF0DqiXMwdCpWE3Ky+Ujaa8=",
+  "dist/pure/index.js": "sha256-C6cdAkOaEPmwZFQx7TPSX1THsJfAZklzX8S1PthRmhE=",
+  "dist/pure/index.d.ts": "sha256-YbbaMegAQiYHREyyx2CukF0DqiXMwdCpWE3Ky+Ujaa8=",
+  "dist/pure/medium-zoom.umd.js": "sha256-RSADI4uNyGAp3ZlK6fjkqJ9g12SMNlH6UccdTtPuQp8=",
+  "dist/pure/medium-zoom.min.umd.js": "sha256-RYpBPl4XdnI1vxpKmRJvc8x5R1u20M3AJDSOWarwCXY=",
   "dist/style.css": "sha256-ckjCs8DSoaI/O+jAYMsF0jf/sI/lGSohcfLNA/IKIbE="
 }

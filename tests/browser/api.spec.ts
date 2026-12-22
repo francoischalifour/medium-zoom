@@ -391,6 +391,53 @@ test('overlay clicks dismiss while unrelated keys leave the zoom open', async ({
   await expect(page.locator('.medium-zoom-overlay')).toHaveCount(0)
 })
 
+test('Tab dismisses the zoom and moves focus to the next visible element', async ({
+  page,
+}) => {
+  await page.evaluate(async () => {
+    document.body.insertAdjacentHTML(
+      'afterbegin',
+      '<button id="before">Before</button>'
+    )
+    document
+      .querySelector('#first')!
+      .insertAdjacentHTML('afterend', '<button id="after">After</button>')
+    window.zoom = window.mediumZoom('#first')
+    document.querySelector<HTMLButtonElement>('#before')!.focus()
+    await window.zoom.open()
+  })
+  // Both buttons are already on screen, so focusing the next one does not
+  // scroll the page past `scrollOffset`.
+  await page.keyboard.press('Tab')
+  await expect(page.locator('#after')).toBeFocused()
+  await expect(page.locator('.medium-zoom-overlay')).toHaveCount(0)
+
+  await page.evaluate(async () => {
+    await window.zoom.open()
+    document.querySelector<HTMLButtonElement>('#after')!.focus()
+  })
+  await page.keyboard.press('Shift+Tab')
+  await expect(page.locator('#before')).toBeFocused()
+  await expect(page.locator('.medium-zoom-overlay')).toHaveCount(0)
+})
+
+test('Tab between template controls leaves the zoom open', async ({ page }) => {
+  await page.evaluate(async () => {
+    document.body.insertAdjacentHTML(
+      'beforeend',
+      '<template id="template"><button id="caption">Caption</button><button id="comment">Comment</button></template>'
+    )
+    window.zoom = window.mediumZoom('#first', { template: '#template' })
+    await window.zoom.open()
+    document.querySelector<HTMLButtonElement>('#caption')!.focus()
+  })
+  await page.keyboard.press('Tab')
+  await expect(page.locator('#comment')).toBeFocused()
+  await expect(page.locator('.medium-zoom-overlay')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.locator('.medium-zoom-overlay')).toHaveCount(0)
+})
+
 test('native browser listeners are registered only while needed', async ({
   page,
 }) => {
