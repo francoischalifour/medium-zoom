@@ -5,6 +5,7 @@ import {
   getScrollY,
   getViewportScale,
   isEscape,
+  isTab,
 } from '#platform'
 import {
   type ContainerOptions,
@@ -71,7 +72,7 @@ interface Scene {
 
 /**
  * Attaches a zoom to the images matching `selector`, opening on click and closing on
- * click, scroll, resize and Escape. Loads `data-zoom-src` or `srcset` images in high
+ * click, scroll, resize, Escape and Tab. Loads `data-zoom-src` or `srcset` images in high
  * resolution.
  *
  * @example mediumZoom('[data-zoomable]', { margin: 24 })
@@ -142,7 +143,17 @@ const mediumZoom = ((
   }
 
   const handleKeyUp = (event: KeyboardEvent) => {
-    if (isEscape(event)) {
+    // Tabbing through the page behind the overlay dismisses the zoom, whether
+    // or not focusing the next element scrolls. Focus has already moved by
+    // keyup, and template controls stay usable while zoomed.
+    if (
+      isEscape(event) ||
+      (isTab(event) &&
+        !(
+          active.__mz_template &&
+          active.__mz_template.contains(event.target as Node)
+        ))
+    ) {
       dismiss()
     }
   }

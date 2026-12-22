@@ -17,6 +17,8 @@ export const getScrollY = (): number => window.scrollY
 export const isEscape = (event: KeyboardEvent): boolean =>
   event.key === 'Escape'
 
+export const isTab = (event: KeyboardEvent): boolean => event.key === 'Tab'
+
 // Each call matches its own query, so its single handler slot is free.
 export const listenForMotionChange = (
   listener: (change: { matches: boolean }) => void
