@@ -15,11 +15,11 @@
     "medium-zoom": "1.1.2"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "7.3.1",
-    "svelte": "5.57.3",
-    "svelte-check": "4.7.7",
-    "typescript": "6.0.3",
-    "vite": "8.3.5"
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "svelte": "5.63.1",
+    "svelte-check": "4.8.2",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
   },
   "installConfig": {
     "hoistingLimits": "workspaces"
