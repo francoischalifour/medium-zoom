@@ -13,13 +13,13 @@
   },
   "dependencies": {
     "medium-zoom": "1.1.2",
-    "vue": "3.5.44"
+    "vue": "3.5.48"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "6.0.10",
-    "typescript": "6.0.3",
-    "vite": "8.3.5",
-    "vue-tsc": "3.3.14"
+    "@vitejs/plugin-vue": "6.1.2",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vue-tsc": "3.4.5"
   },
   "installConfig": {
     "hoistingLimits": "workspaces"
